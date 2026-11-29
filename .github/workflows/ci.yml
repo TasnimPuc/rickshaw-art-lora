@@ -1,0 +1,12 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install diffusers transformers peft accelerate safetensors numpy pandas pillow requests matplotlib pytest ipython nbformat
+      - run: python -m pytest -q   # tiny SDXL + tiny CLIP built offline: data, licence filter, cache, LoRA train+resume, generation, CLIP checks

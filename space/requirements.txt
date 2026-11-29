@@ -1,0 +1,8 @@
+torch
+diffusers
+transformers
+peft
+accelerate
+safetensors
+huggingface_hub
+streamlit
