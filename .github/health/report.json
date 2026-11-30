@@ -2,7 +2,7 @@
   "metrics": {
     "repo": "TasnimPuc/rickshaw-art-lora",
     "url": "https://github.com/TasnimPuc/rickshaw-art-lora",
-    "generated": "2026-11-29T15:25Z",
+    "generated": "2026-11-30T04:42Z",
     "window_days": 90,
     "description": "Generates new images in Bangladeshi rickshaw-painting style: SDXL LoRA trained only on freely licensed / own photos, with CLIP style & memorization checks.",
     "topics": [
@@ -26,10 +26,10 @@
     "stars": 0,
     "forks": 0,
     "created": "2026-11-29T15:14:00Z",
-    "pushed": "2026-11-29T15:14:10Z",
-    "days_since_push": 0.01,
-    "commits_window": 1,
-    "commits_year": 1,
+    "pushed": "2026-11-29T15:25:27Z",
+    "days_since_push": 0.55,
+    "commits_window": 2,
+    "commits_year": 2,
     "commits_capped": false,
     "authors_window": 1,
     "authors_year": 1,
@@ -60,7 +60,7 @@
     "median_issue_close_days": null,
     "median_pr_merge_days": null,
     "workflows": 2,
-    "ci_runs": 1,
+    "ci_runs": 2,
     "ci_success_rate": 1.0,
     "releases": 0,
     "last_release": null,
@@ -69,11 +69,11 @@
     "api_calls": 21
   },
   "health": {
-    "score": 49,
+    "score": 50,
     "grade": "D",
     "parts": {
       "activity": {
-        "score": 15.0,
+        "score": 16.5,
         "max": 25
       },
       "community": {
